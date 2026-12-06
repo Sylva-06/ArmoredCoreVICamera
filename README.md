@@ -30,7 +30,7 @@
 
 ![默认按键](docs/images/keybindings.png)
 
-当前为测试版，暂停、减速和竖屏仍需更多实际战斗反馈。问题反馈请附 `data/client.log` 和 `ac6-core.log`。
+当前功能已在游戏 **1.9.0.0** 完成实机测试。问题反馈请附 `data/client.log` 和 `ac6-core.log`。
 
 ## 构建
 

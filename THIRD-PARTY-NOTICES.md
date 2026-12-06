@@ -32,4 +32,4 @@
 
 ## AC6 适配参考
 
-[ghostinthecamera/IGCS-GITC](https://github.com/ghostinthecamera/IGCS-GITC)，固定提交3f39db9ff45cd749b3aaa8cd8b3a3323a9bec14d。参考相机矩阵/FOV布局及相机读取、写入与HUD指令特征，保留[BSD-2-Clause许可](licenses/IGCS-GITC-BSD.txt)。此测试版基于本项目DS3客户端/数学与输入代码独立适配，不包含商业成品。
+[ghostinthecamera/IGCS-GITC](https://github.com/ghostinthecamera/IGCS-GITC)，固定提交3f39db9ff45cd749b3aaa8cd8b3a3323a9bec14d。参考相机矩阵/FOV布局及相机读取、写入与HUD指令特征，保留[BSD-2-Clause许可](licenses/IGCS-GITC-BSD.txt)。AC6适配基于本项目DS3客户端/数学与输入代码独立适配，不包含商业成品。

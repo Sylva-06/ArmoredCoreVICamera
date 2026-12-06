@@ -57,7 +57,7 @@ public class PreviewForm:Form {
  public PreviewForm():this(PreviewDpi.Scale){}
  internal PreviewForm(float factor){
   scale=factor;
-  Text="Armored Core VI Camera · Trial";FormBorderStyle=FormBorderStyle.None;AutoScaleMode=AutoScaleMode.None;
+  Text="Armored Core VI Camera";FormBorderStyle=FormBorderStyle.None;AutoScaleMode=AutoScaleMode.None;
   var work=Screen.FromPoint(Cursor.Position).WorkingArea;
   MinimumSize=new Size(Math.Min(D(840),work.Width),Math.Min(D(520),work.Height));ClientSize=new Size(Math.Min(D(1200),work.Width),Math.Min(D(800),work.Height));StartPosition=FormStartPosition.CenterScreen;
   BackColor=Bg;Font=new Font("Microsoft YaHei UI",12);DoubleBuffered=true;KeyPreview=true;SetStyle(ControlStyles.ResizeRedraw,true);
@@ -287,7 +287,7 @@ public class PreviewForm:Form {
  }
  void Notes(Graphics g){
   string[] titles={"运行环境","存档与备份","模组兼容","更新与退出"};
-  string[] bodies={"Windows x64 · Armored Core VI 1.9.0.0 · .NET Framework 4.x\n仅离线使用。","存档由游戏启动配置决定，测试前请备份。","仅在关闭EAC的离线模式使用；此AC6版本尚待实机验证。\n隐藏菜单后仍可操作，使用菜单前请恢复显示。","更新程序前请退出游戏。\n“恢复并断开”可恢复相机、界面与时间状态。"};
+  string[] bodies={"Windows x64 · Armored Core VI 1.9.0.0 · .NET Framework 4.x\n仅离线使用。","存档由游戏启动配置决定，使用前请备份。","使用关闭 EAC 的离线启动方式。\n隐藏菜单后仍可操作，使用菜单前请恢复显示。","更新程序前请退出游戏。\n“恢复并断开”可恢复相机、界面与时间状态。"};
   float gap=(ViewH-252)/4;
   for(int i=0;i<4;i++){float y=166+i*gap;Section(g,titles[i],y);Body(g,bodies[i],y+40,58);if(i<3)Line(g,X,y+gap-18,X+CW,y+gap-18);}
  }
